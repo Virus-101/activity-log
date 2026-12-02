@@ -54,3 +54,4 @@
 - **2026-11-28** - Talk is cheap. Show me the code. - Linus Torvalds
 - **2026-11-29** - First, solve the problem. Then, write the code. - John Johnson
 - **2026-11-30** - Debugging is twice as hard as writing the code. - Kernighan
+- **2026-12-02** - Premature optimization is the root of all evil. - Knuth
