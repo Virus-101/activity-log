@@ -57,3 +57,4 @@
 - **2026-12-02** - Premature optimization is the root of all evil. - Knuth
 - **2026-12-03** - Make it work, make it right, make it fast. - Kent Beck
 - **2026-12-04** - Simplicity is prerequisite for reliability. - Dijkstra
+- **2026-12-05** - Programs must be written for people to read. - Abelson & Sussman
