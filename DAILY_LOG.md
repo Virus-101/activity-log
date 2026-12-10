@@ -1,6 +1,5 @@
 # Daily Log
 
-- **2026-10-08** - Make it work, make it right, make it fast. - Kent Beck
 - **2026-10-09** - Simplicity is prerequisite for reliability. - Dijkstra
 - **2026-10-10** - Programs must be written for people to read. - Abelson & Sussman
 - **2026-10-11** - Talk is cheap. Show me the code. - Linus Torvalds
@@ -60,3 +59,4 @@
 - **2026-12-06** - Talk is cheap. Show me the code. - Linus Torvalds
 - **2026-12-08** - Debugging is twice as hard as writing the code. - Kernighan
 - **2026-12-09** - Code is like humor. When you have to explain it, it's bad. - Cory House
+- **2026-12-10** - Premature optimization is the root of all evil. - Knuth
